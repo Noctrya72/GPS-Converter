@@ -8,3 +8,4 @@ Compilation en .exe :
 3. pyinstaller --onefile --windowed app.py
 
 Le .exe sera créé dans le dossier dist.
+nouvelle compil.
